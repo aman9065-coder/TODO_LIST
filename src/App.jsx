@@ -4,9 +4,7 @@ import { useState } from "react"
 import Create from "./component/Create"
 import Read from "./component/Read"
 const App = () => {
-   const [arr, setarr] = useState( [
-    { id:1 , task:"Study",isCompleted:false},
-  ])
+
 
 
 
@@ -14,10 +12,10 @@ const App = () => {
 
 
   return (
-    <div>
-      <Create arr={arr} setarr={setarr}/>
-            <hr />
-      <Read arr={arr} setarr={setarr}/>      
+    <div className="w-screen h-screen bg-gray-800 text-white flex p-10">
+      <Create/>
+          
+      <Read />      
     
     </div>
   )
